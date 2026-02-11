@@ -1,0 +1,20 @@
+-is [System.Collections.IList])
+        {
+            $pathInstallValue = $pathParameterValue | Where-Object { $rxInstallEquals.IsMatch($_) } | Select-Object -Last 1
+            if ($null -ne $pathInstallValue)
+            {
+                Write-Debug "Found --path install=... in package parameters (among other --path values)."
+                $pathsWithoutInstall = @($pathParameterValue | Where-Object { -not $rxInstallEquals.IsMatch($_) })
+                $updatedPathsList = New-Object -TypeName System.Collections.Generic.List``1[System.String] -ArgumentList (,[string[]]($pathsWithoutInstall))
+                if ($updatedPathsList.Count -gt 1)
+                {
+                    Write-Debug "Removing install=... from the list of --path values (remaining: $($updatedPathsList.Count))."
+                    $parameters['path'] = $updatedPathsList
+                }
+                elseif ($updatedPathsList.Count -eq 1)
+                {
+                    Write-Debug "Removing install=... from the list of --path values. Only 1 other --path value remains, so converting to scalar value."
+                    $parameters['path'] = $updatedPathsList[0]
+                }
+                else
+           

@@ -1,0 +1,6 @@
+)\Google\GoogleUpdater\updater.log" --initial-client-data=0x254,0x258,0x25c,0x230,0x260,0x7ff620d01a78,0x7ff620d01a84,0x7ff620d01a90
+[4108:4708:0910/100945.688:VERBOSE1:chrome\updater\updater.cc:319] OS version: 10.0.22631.2715, System uptime (seconds): 9, parent pid: 4420
+[4420:4496:0910/100945.688:VERBOSE1:chrome\updater\crash_reporter.cc:120] Crash handler launched and ready.
+[4420:4496:0910/100945.703:VERBOSE1:chrome\updater\crash_client.cc:106] Found 0 completed crash reports
+[4420:4496:0910/100945.703:VERBOSE1:chrome\updater\crash_client.cc:124] Found 0 pending crash reports
+[4420:4496:0910/100945.703:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:77] usage stats enabled by ap

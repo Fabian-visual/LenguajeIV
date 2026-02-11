@@ -1,0 +1,17 @@
+-Warning "$($proc.Name) process $($proc.Id) exited with code $($proc.ExitCode)"
+                        if ($exitCode -eq 0)
+                        {
+                            $exitCode = $proc.ExitCode
+                        }
+                    }
+                }
+
+                Write-Debug ('[{0:yyyyMMdd HH:mm:ss.fff}] Looking for still running VS installer processes' -f (Get-Date))
+            }
+            finally
+            {
+                $vsInstallerProcesses | ForEach-Object { $_.Dispose() }
+                $vsInstallerProcesses = $null
+            }
+        }
+        el

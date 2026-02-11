@@ -1,0 +1,17 @@
+hich is still lower than the requirement of version $RequiredEngineVersion or later."
+                }
+                else
+                {
+                    Write-Verbose "The Visual Studio Installer engine got updated to version $($updated.EngineVersion), which satisfies the requirement of version $RequiredEngineVersion or later."
+                }
+            }
+        }
+        else
+        {
+            Write-Warning "Unable to determine the Visual Studio Installer engine version after the update."
+        }
+
+        $updatedHealth = $updated | Get-VisualStudioInstallerHealth
+        if (-not $updatedHealth.IsHealthy)
+        {
+            if ($attem

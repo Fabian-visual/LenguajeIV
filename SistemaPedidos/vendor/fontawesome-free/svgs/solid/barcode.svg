@@ -1,0 +1,6 @@
+_bootstrapper\vs_installer\i43fsoz.cow\vs_installer.opc
+[2d88:0019][2025-08-05T10:51:19] Download of 'https://download.visualstudio.microsoft.com/download/pr/92d8ef2d-f13b-4768-84e8-c9fd160e0180/199EC99B3C84FEBDF7DB6F0F46B3B4425994EABA38871C7C7F38A4F7B3A9EB64/vs_installer.opc' succeeded using engine 'WebClient'
+[2d88:0006][2025-08-05T10:51:19] Current OptIn value is 1
+[2d88:0006][2025-08-05T10:51:19] Extracting file 'vs_installer.version.json' from package stream.
+[2d88:0006][2025-08-05T10:51:19] File found 'vs_installer.version.json' in package stream.
+[2d88:0017][2025-08-05T10:51:20] Download requested: https://download.visualstudio.microsoft.com/download/pr/a08e605d-7930-4fcf-91da-d9742d48294b/cdb7a0af7968f7bc7280e41185329f00/lates

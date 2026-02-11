@@ -1,0 +1,5 @@
+)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\Extensions\Microsoft\CodeSense\Framework\Microsoft.VisualStudio.CodeSense.Common.dll for X86 ngen
+[0ac0:0004][2025-08-05T11:25:44] Successfully queued file '/Contents/Common7/IDE/Extensions/Microsoft/CodeSense/Framework/Microsoft.VisualStudio.CodeSense.Common.dll' for ngen
+[0ac0:0004][2025-08-05T11:25:44] Processing file /Contents/Common7/IDE/Extensions/Microsoft/CodeSense/Framework/Microsoft.VisualStudio.CodeSense.dll
+[0ac0:0004][2025-08-05T11:25:44] Started: Copying file /Contents/Common7/IDE/Extensions/Microsoft/CodeSense/Framework/Microsoft.VisualStudio.CodeSense.dll to C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\Extensions\Microsoft\CodeSense\Framework\Microsoft.VisualStudio.CodeSense.dll
+[0ac0:0004][2025-08-05T11:25:44] Completed: Copying file /Contents/Common7/IDE/Extensions/Microsoft/CodeSense/Framework/Microsoft.VisualStudio.CodeSense.dll to C:\Program Files (x86)\

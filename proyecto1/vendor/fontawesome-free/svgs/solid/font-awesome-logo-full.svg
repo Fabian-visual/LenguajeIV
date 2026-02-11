@@ -1,0 +1,39 @@
+6)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  STEH: <-- handle_output
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  STEH: --> handle_output
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  handle_output: StatusEventHandler
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  STEH: <-- handle_output
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> handle_output
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  handle_output: Configurator
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> Configurator::HandleAceMessage
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  SERVICE_STATUS_CHANGED
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  serviceName: StatusEventHandler, status: 1
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> ChangeServiceState
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  AsyncActivationManager: refreshing on operation 0, waiting 8
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> StartAceService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  StartAceService: PortForwardingService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  Starting: PortForwardingService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFWS: started
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFWS: --> initSubService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PortForwardingService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFWS: <-- initSubService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFWS: --> startSubService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  GmsService: sending message to Configurator
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  GmsService: sending message - found destination service
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PortForwardingService, 0x366CFB0
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFWS: <-- startSubService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: <-- StartAceService
+(4776)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  Main LMS Thread started
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: <-- ChangeServiceState Status: 1
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: <-- Configurator::HandleAceMessage
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> Configurator::HandleAceMessage
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  SERVICE_STATUS_CHANGED
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  serviceName: PortForwardingService, status: 1
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> ChangeServiceState
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  AsyncActivationManager: refreshing on operation 0, waiting 7
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  CONF: --> StartAceService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  StartAceService: PartialFWUpdateService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  Starting: PartialFWUpdateService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  EventHandler::init PartialFWUpdateService 
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PFU: --> initSubService
+(4416)[2025-08-14 14:25:06.730017][LM_DEBUG   ]  PartialFWUpdateService
+(4416)[2025-08-14 14:25:06.730017][L

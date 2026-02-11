@@ -1,0 +1,13 @@
+($null -eq $exitCode)
+                    {
+                        $exitCode = $proc.ExitCode
+                    }
+                    Write-Debug ("[{0:yyyyMMdd HH:mm:ss.fff}] $($proc.Name) process $($proc.Id) exited with code '$($proc.ExitCode)'" -f (Get-Date))
+                    if ($proc.ExitCode -ne 0 -and $null -ne $proc.ExitCode)
+                    {
+                        Write-Warning "$($proc.Name) process $($proc.Id) exited with code $($proc.ExitCode)"
+                        if ($exitCode -eq 0)
+                        {
+                            $exitCode = $proc.ExitCode
+                        }
+                    }

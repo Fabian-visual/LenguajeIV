@@ -1,0 +1,8 @@
+sage type:512
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  EventManager::subscribe WMIEventHandler for events
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  GmsService: sending message to WMIEventHandler
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  GmsService: sending message - found destination service
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  EventManager::HandleAceMessage type:512
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  EventManager::subscribe WinLogEventHandler for events
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  GmsService: sending message to WinLogEventHandler
+(4112)[2025-10-11 10:36:23.779264][LM_DEBUG   ]  GmsService: sending message - fo

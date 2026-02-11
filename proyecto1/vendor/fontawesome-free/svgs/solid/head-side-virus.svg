@@ -1,0 +1,14 @@
+sage type:512
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EventManager::subscribe WMIEventHandler for events
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  GmsService: sending message to WMIEventHandler
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  GmsService: sending message - found destination service
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EventManager::HandleAceMessage type:512
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EventManager::subscribe WinLogEventHandler for events
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  GmsService: sending message to WinLogEventHandler
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  GmsService: sending message - found destination service
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EVMG: <-- handle_output
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EVMG: --> handle_output
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  handle_output: EventManager
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EVMG: <-- handle_output
+(5000)[2025-10-08 10:27:53.550109][LM_DEBUG   ]  EVMG: --> handle_output
+(5000)[2025-10-08 

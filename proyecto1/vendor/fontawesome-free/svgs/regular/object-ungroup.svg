@@ -1,0 +1,24 @@
+es32 = ${Env:ProgramFiles}
+            }
+
+            $mscorlibPath = "$programFiles32\Reference Assemblies\Microsoft\Framework\.NETFramework\v${version}\mscorlib.dll"
+            Write-Warning "The native installer crashed, checking if it managed to install the devpack before the crash"
+            Write-Debug "Testing existence of $mscorlibPath"
+            if (Test-Path -Path $mscorlibPath)
+            {
+                Write-Verbose "mscorlib.dll found: $mscorlibPath"
+                Write-Verbose 'This probably means the devpack got installed successfully, despite the installer crash'
+                $installResult.ShouldFailInstallation = $false
+                $installResult.ExitCode = $ERROR_SUCCESS # to avoid triggering failure detection in choco.exe
+            }
+            else
+            {
+                Write-Verbose "mscorlib.dll not found in expected location: $mscorlibPath"
+                Write-Verbose 'This probably means the installer crashed before it could fully install the devpack'
+            }
+        }
+    }
+
+    $innerArgs = New-Object System.Collections.Hashtable -ArgumentList @($PSBoundParameters)
+    [void]$innerArgs.Remove('ProductNameWithVersion')
+    Install-DotNetFrameworkOrDevPack @innerArgs -ExitCodeHandler $e
